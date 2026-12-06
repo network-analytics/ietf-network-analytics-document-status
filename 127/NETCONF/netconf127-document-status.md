@@ -20,10 +20,10 @@ https://datatracker.ietf.org/meeting/126/session/netconf
 
 ### draft-ietf-netconf-yp-transport-capabilities
 * **URL**: https://datatracker.ietf.org/doc/draft-ietf-netconf-yp-transport-capabilities/
-* **State**: Working group last call suceeded. Feedback from OPS directorate and YANG docters merged into -02, feedback pending. Feedback from Rob addressed in -03. Shepherd review addressed in -04. Feedback from Reshad addressed in -05. Adressed TSVART input from Tommy Pauly in -06. Addressed SecDir from Christian in -07.
+* **State**: Working group last call suceeded. Feedback from OPS directorate and YANG docters merged into -02, feedback pending. Feedback from Rob addressed in -03. Shepherd review addressed in -04. Feedback from Reshad addressed in -05. Adressed TSVART input from Tommy Pauly in -06. Addressed SecDir from Christian in -07. Merged input from Mahesh in -08 and -09.
 * **Mailinglist**: https://mailarchive.ietf.org/arch/browse/netconf/?q=draft-ietf-netconf-yp-transport-capabilities
 * **Task**: https://mailarchive.ietf.org/arch/msg/netconf/FrI4rKXX7mJY72uBe0zF0JYzkBk/
-* **Diff**: https://author-tools.ietf.org/diff?doc_1=draft-ietf-netconf-yp-transport-capabilities-07&url_2=https://raw.githubusercontent.com/network-analytics/draft-netana-netconf-yang-push-transport-capabilities/refs/heads/main/draft-ietf-netconf-yp-transport-capabilities-08.txt
+* **Diff**: https://author-tools.ietf.org/diff?doc_1=draft-ietf-netconf-yp-transport-capabilities-08&url_2=https://raw.githubusercontent.com/network-analytics/draft-netana-netconf-yang-push-transport-capabilities/refs/heads/main/draft-ietf-netconf-yp-transport-capabilities-09.txt
 
 ### draft-ietf-netconf-notif-envelope
 * **URL**: https://datatracker.ietf.org/doc/draft-ietf-netconf-notif-envelope/
